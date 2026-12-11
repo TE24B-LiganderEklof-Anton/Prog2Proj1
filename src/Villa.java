@@ -1,4 +1,6 @@
-public class Villa extends Byggnad {
+import java.util.ArrayList;
+
+public class Villa extends Byggnad implements LedigAdress{
     private int antalRum;
 
     public Villa(int pris, String adress, String agare, int antalRum){
@@ -6,9 +8,23 @@ public class Villa extends Byggnad {
         this.antalRum = antalRum;
     }
 
+    @Override 
     public String toString(){
         String str = super.toString();
         str += "/n antalRum:" + antalRum;
         return str;
     }
+
+    @Override
+    public boolean adressArLedig(ArrayList<Byggnad> bäställningar) {
+        boolean ledig = true;
+        for (Byggnad byggnad : bäställningar) {
+            if (byggnad.adress == adress) {
+                ledig = false;
+                break;
+            }
+        }
+        return ledig;
+    }
+    
 }

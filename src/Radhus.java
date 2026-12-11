@@ -1,4 +1,7 @@
-public class Radhus extends Byggnad{
+import java.util.ArrayList;
+
+public class Radhus extends Byggnad implements LedigAdress
+{
     private int antalRum;
     private int rad;
 
@@ -8,6 +11,7 @@ public class Radhus extends Byggnad{
         this.rad = rad;
     }
 
+    @Override 
     public String toString(){
         String str = super.toString();
         str += "/n antalRum:" + antalRum;
@@ -15,5 +19,17 @@ public class Radhus extends Byggnad{
         return str;
     }
 
+    @Override
+    public boolean adressArLedig(ArrayList<Byggnad> bäställningar) {
+        boolean ledig = true;
+        for (Byggnad byggnad : bäställningar) {
+            if (byggnad.adress == adress) {
+                ledig = false;
+                break;
+            }
+        }
+        return ledig;
+    }
+    
 
 }
