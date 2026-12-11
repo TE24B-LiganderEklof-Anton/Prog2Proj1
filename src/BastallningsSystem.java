@@ -21,5 +21,8 @@ public class BastallningsSystem {
     public void bastall(Byggnad bastallning){
         bastallningar.add(bastallning);
     }
+    public ArrayList<Byggnad> getBastallningar(){
+        return  bastallningar;
+    }
 
 }

@@ -5,8 +5,8 @@ abstract class Byggnad{
 
     public Byggnad(int pris, String adress, String agare){
         this.pris = pris;
-        this.adress = adress;
-        this.agare = agare;
+        this.adress = adress.toLowerCase();
+        this.agare = agare.toLowerCase();
     }
     public String toString(){
         String str = 
