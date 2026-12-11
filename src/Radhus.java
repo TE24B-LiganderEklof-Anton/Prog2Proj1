@@ -20,9 +20,9 @@ public class Radhus extends Byggnad implements LedigAdress
     }
 
     @Override
-    public boolean adressArLedig(ArrayList<Byggnad> bäställningar) {
+    public boolean adressArLedig(ArrayList<Byggnad> bastallningar) {
         boolean ledig = true;
-        for (Byggnad byggnad : bäställningar) {
+        for (Byggnad byggnad : bastallningar) {
             if (byggnad.adress == adress) {
                 ledig = false;
                 break;
