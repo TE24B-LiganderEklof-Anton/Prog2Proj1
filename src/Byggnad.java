@@ -8,5 +8,13 @@ abstract class Byggnad{
         this.adress = adress;
         this.agare = agare;
     }
-    public abstract String toString();
+    public String toString(){
+        String str = 
+        "Villa"
+        +"/n Pris:"+pris
+        +"/n Adress:"+adress
+        +"/n agare:"+agare
+        ;
+        return str;
+    };
 }
