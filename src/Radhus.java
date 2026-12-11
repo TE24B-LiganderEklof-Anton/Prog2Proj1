@@ -5,7 +5,7 @@ public class Radhus extends Byggnad implements LedigAdress
     private int antalRum;
     private int rad;
 
-    public Radhus(int pris, String adress, String agare, int antalRum, int rad){
+    public Radhus(double pris, String adress, String agare, int antalRum, int rad){
         super(pris,adress,agare);
         this.antalRum = antalRum;
         this.rad = rad;

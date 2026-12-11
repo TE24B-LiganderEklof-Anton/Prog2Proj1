@@ -3,7 +3,7 @@ import java.util.ArrayList;
 public class Villa extends Byggnad implements LedigAdress{
     private int antalRum;
 
-    public Villa(int pris, String adress, String agare, int antalRum){
+    public Villa(double pris, String adress, String agare, int antalRum){
         super(pris,adress,agare);
         this.antalRum = antalRum;
     }

@@ -3,7 +3,7 @@ abstract class Byggnad{
     protected String adress;
     protected String agare;
 
-    public Byggnad(int pris, String adress, String agare){
+    public Byggnad(double pris, String adress, String agare){
         this.pris = pris;
         this.adress = adress.toLowerCase();
         this.agare = agare.toLowerCase();
